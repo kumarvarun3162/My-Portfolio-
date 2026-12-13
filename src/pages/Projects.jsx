@@ -4,18 +4,6 @@ import { useState } from "react";
 const projects = [
   {
     id: 1,
-    title: "AI Code Vulnerability Detector",
-    description:
-      "AI-powered tool that scans student code to detect vulnerabilities.",
-    details:
-      "Uses ML + NLP to analyze code, detect flaws, and suggest fixes. Built for real-world deployment.",
-    tech: ["Python", "ML", "Security"],
-    github: "https://github.com/kumarvarun3162/code-vulnerability-checker",
-    live: "https://code-vulnerability-checker.onrender.com/",
-    video: "code-vulnerability-demo.mp4",
-  },
-  {
-    id: 2,
     title: "Code Review MCP Server",
     description:
       "AI-powered MCP server for intelligent code review, vulnerability detection, and contextual developer feedback.",
@@ -27,61 +15,29 @@ const projects = [
     video: "CodeReview-MCP.mp4",
   },
   {
-    id: 3,
-    title: "Bangalore Civic Complaints Analysis",
+    id: 2,
+    title: "India Biz",
     description:
-      "Data analysis project uncovering patterns in civic issues across Bangalore.",
+      "Get your business found online today.",
     details:
-      "Performed data cleaning, preprocessing, and visualization on civic complaint datasets to identify trends in infrastructure issues like roads, garbage, and public services. Built interactive dashboards (Power BI) to provide actionable insights.",
-    tech: ["Python", "Pandas", "Data Analysis", "Power BI"],
-    github: "https://github.com/kumarvarun3162/bangalore-civic-complaints-analysis",
-    live: "#", 
-    video: "civic-demo.mp4" 
+      "India Biz is a platform that helps businesses establish an online presence. It provides tools for creating business profiles, managing listings, and enhancing visibility on search engines and social media platforms. The platform aims to support small and medium-sized enterprises in reaching a wider audience and growing their customer base.",
+    tech: ["Python", "ReactJS", "FastAPI", "MongoDB", "TailwindCSS"],
+    github: "https://github.com/kumarvarun3162/India-Biz",
+    live: "https://india-biz.netlify.app/", 
+    video: "india-biz.mp4" 
   },
   {
-  id: 4,
-  title: "Earthquake Monitoring App",
+  id: 3,
+  title: "Breast Cancer Detection",
   description:
-    "Real-time earthquake tracking and visualization system.",
+    "AI-powered system for early detection of breast cancer.",
   details:
-    "Fetches live earthquake data from APIs and visualizes it on interactive maps. Displays magnitude, location, and time of earthquakes with dynamic updates. Helps users monitor seismic activity globally.",
-  tech: ["Flask", "API", "Maps", "JavaScript"],
-  github: "https://github.com/kumarvarun3162/earthquake-monitoring-app",
+    "Utilizes machine learning algorithms to analyze medical images and assist in early diagnosis of breast cancer. Provides accurate predictions and supports healthcare professionals in making informed decisions.",
+  tech: ["Python", "TensorFlow", "OpenCV", "Flask"],
+  github: "https://github.com/kumarvarun3162/breast-cancer-detection-ai",
   live: "#",
-  video: "earthquake-demo.mp4" 
+  video: "breast-cancer-demo.mp4" 
 },
-{
-  id: 5,
-  title: "Activation Function Visualizer",
-  description:
-    "Interactive visualization of neural network activation functions.",
-  details:
-    "Built an interactive tool to visualize popular activation functions like ReLU, Sigmoid, and Tanh in real-time. Helps understand how neural networks learn by showing function behavior graphically with dynamic inputs.",
-  tech: ["Python", "Matplotlib", "FastAPI", "Machine Learning", "Plotly JS"],
-  github: "https://github.com/kumarvarun3162/Activation-Function-Visualizer",
-  live: "https://activation-function-visualizer.onrender.com/",
-  video: "activation-demo.mp4"
-},
-{
-  id: 6,
-  title: "Intelligent Business Analytics Platform",
-  description:
-    "End-to-end data analytics platform that transforms raw, messy data into actionable business insights with AI-narrated reports.",
-  details:
-    "Built a full-stack analytics platform where users upload raw CSV, Excel, or JSON files and the system automatically runs an 8-stage data cleaning pipeline (handling nulls, duplicates, outliers, type inference), feature engineering (encoding, scaling, binning, derived features), statistical analysis (EDA, PCA, correlation matrices, hypothesis testing), and generates an interactive Plotly dashboard with 8 chart types. The platform uses Groq's Llama 3.3 70B model to generate professional PDF reports with narrative sections like executive summary, key findings, and ML readiness assessment. Includes a real-time SSE streaming report generator, downloadable ML-ready CSV, and a data passport JSON for full pipeline reproducibility.",
-  tech: [
-    "React",
-    "Plotly.js",
-    "FastAPI",
-    "Scikit-learn",
-    "Groq API",
-    "SQLite",
-    "Render"
-  ],
-  github: "https://github.com/kumarvarun3162/Intelligent-Business-Analytics-Platform",
-  live: "https://intelligent-business-analytics-platform.onrender.com",
-  video: "ibap-demo.mp4"
-}
 ];
 
 export default function Projects() {
